@@ -33,8 +33,8 @@ a Python API.
 
 ### Background
 
-Previously contributed to **INFILTR8**, a reconnaissance analysis platform sponsored
-by U.S. Army DEVCOM, serving as Quality Manager/V&V on a nine-person team.
+**INFILTR8** — reconnaissance analysis platform sponsored by U.S. Army DEVCOM,
+built as a two-semester academic project. Quality Manager/V&V on a nine-person team. Private repository.
 
 ---
 
