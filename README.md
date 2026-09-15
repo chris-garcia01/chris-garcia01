@@ -19,15 +19,13 @@ a Python API.
 
 ### Tech
 
-**Languages** — Python, JavaScript, TypeScript, Java, C, SQL, HTML/CSS
+**Languages** — Python, C, Java, JavaScript, TypeScript, Dart, SQL, HTML/CSS
 
-**Frontend** — React, Svelte, Tailwind CSS
+**Security** — Nmap, Wireshark, Metasploit, Netcat, Hydra, John the Ripper
 
-**Backend & Data** — Node.js, FastAPI, Neo4j, NetworkX, PyVis
+**Frameworks & Libraries** — React, Node.js, Svelte, Flutter, Tailwind CSS, NetworkX, PyVis
 
-**Security** — Nmap, Wireshark, Metasploit, Hydra, Netcat, John the Ripper
-
-**Tools** — Git, Docker, Linux
+**Tools** — Git, Docker, Neo4j
 
 ---
 
