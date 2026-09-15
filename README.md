@@ -1,16 +1,41 @@
-## Hi there 👋
+## Hey, I'm Christian
 
-<!--
-**chris-garcia01/chris-garcia01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS in Computer Science at UTEP, graduating December 2026, with a Graduate Certificate
+in Cyber Security. Studying for CompTIA Security+.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working on
+
+**ZKNAP** — a Zero-Knowledge Proof protocol that prevents ARP spoofing by verifying
+IP/MAC binding ownership without exposing credentials. Validated against 19 attack
+scenarios; moving from simulation to live network implementation.
+
+**NexScan v2** — rebuilding a Python network scanner and topology mapper as a web
+application, replacing the Tkinter desktop GUI with a browser-based interface over
+a Python API.
+
+---
+
+### Tech
+
+**Languages** — Python, JavaScript, TypeScript, Java, C, SQL, HTML/CSS
+
+**Frontend** — React, Svelte, Tailwind CSS
+
+**Backend & Data** — Node.js, FastAPI, Neo4j, NetworkX, PyVis
+
+**Security** — Nmap, Wireshark, Metasploit, Hydra, Netcat, John the Ripper
+
+**Tools** — Git, Docker, Linux
+
+---
+
+### Background
+
+Previously contributed to **INFILTR8**, a reconnaissance analysis platform sponsored
+by U.S. Army DEVCOM, serving as Quality Manager/V&V on a nine-person team.
+
+---
+
+Open to security engineering and software roles starting January 2027.
