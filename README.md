@@ -7,7 +7,7 @@ in Cyber Security. Studying for CompTIA Security+.
 
 ### Currently working on
 
-**ZKNAP** — a Zero-Knowledge Proof protocol that prevents ARP spoofing by verifying
+**ZKPASP** — a Zero-Knowledge Proof protocol that prevents ARP spoofing by verifying
 IP/MAC binding ownership without exposing credentials. Validated against 19 attack
 scenarios; moving from simulation to live network implementation.
 
