@@ -25,11 +25,7 @@ only a 5-character SHA-1 prefix leaves the device. TOTP implemented to RFC 6238.
 was removed after device testing showed the secure-storage plugin could release
 protected keys without a fresh fingerprint.
 
-**ZKPASP** — Zero-knowledge proof protocol that prevents ARP spoofing by having a
-device prove it owns its IP/MAC binding without revealing credentials. Adapted a
-peer-reviewed IEEE SaTML 2025 codebase in Python using the Poseidon hash.
-Validated against 19 attack scenarios — spoofed credentials, address mismatches,
-replay attacks — blocking all 19.
+**ZKPASP**: Zero-knowledge proof protocol that prevents ARP spoofing by having a device prove it owns its IP/MAC binding without revealing its credentials. Adapted a peer-reviewed IEEE SaTML 2025 codebase in Python using the Poseidon hash. Validated against 19 test cases, including spoofed credentials, address mismatches, and replay attacks, with every case handled correctly.
 
 **SHPE/MAES UTEP Chapter App** — Led the UI redesign of the joint chapter app in
 React for iOS and Android: shared theme, navigation, and core screens.
